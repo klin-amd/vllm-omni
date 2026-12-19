@@ -1,0 +1,15 @@
+{
+  "shape": [
+    1,
+    48,
+    13,
+    30,
+    50
+  ],
+  "timestep": 999.0,
+  "initial_sha256": "ce38b6a805737c4ef6fa971595134ac7ec324b654d2794210e332bda5be109f8",
+  "mask": false,
+  "cfg": 2,
+  "ulysses": 1,
+  "dtype": "torch.bfloat16"
+}

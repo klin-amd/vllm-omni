@@ -1,0 +1,7 @@
+Building SP subgroups from explicit sp_group_ranks (sp_size=2, ulysses=2, ring=1, use_ulysses_low=True).
+Cache-dit enabled successfully on Wan22Pipeline
+Collected Context Config: DBCache_F1B0_W4I1M0MC3_R0.24_CFG1, Calibrator Config: None
+Collected Context Config: DBCache_F1B0_W4I1M0MC3_R0.24_N2_CFG1, Calibrator Config: None
+Collected Context Config: DBCache_F1B0_W4I1M0MC3_R0.24_N12_CFG1, Calibrator Config: None
+SP auto-padding applied 1 token(s) (seq_len=4875, ulysses_degree=2). Padding tokens are not masked from attention (mask_sp_padding=False), which avoids the varlen attention path but may produce minor numerical differences. Set parallel_config.mask_sp_padding=True to restore strict masking.
+WAN_EVIDENCE completed

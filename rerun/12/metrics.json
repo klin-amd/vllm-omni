@@ -1,0 +1,20 @@
+{
+  "cfg": {
+    "rel_l2": 0.0,
+    "psnr_db": "inf"
+  },
+  "base-on": {
+    "rel_l2": 0.04215209069243395,
+    "psnr_db": 26.61178388529261
+  },
+  "pr-off": {
+    "rel_l2": 0.04215209069243395,
+    "psnr_db": 26.61178388529261
+  },
+  "pr-on": {
+    "rel_l2": 0.03551090633458465,
+    "psnr_db": 27.74946229269021
+  },
+  "base_on_equals_pr_off_noise": true,
+  "base_on_equals_pr_off_rgb": true
+}

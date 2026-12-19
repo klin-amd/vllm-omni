@@ -1,0 +1,6 @@
+Building SP subgroups from explicit sp_group_ranks (sp_size=2, ulysses=2, ring=1, use_ulysses_low=True).
+Cache-dit enabled successfully on Wan22Pipeline
+Collected Context Config: DBCache_F1B0_W4I1M0MC3_R0.24_CFG1, Calibrator Config: None
+Collected Context Config: DBCache_F1B0_W4I1M0MC3_R0.24_N2_CFG1, Calibrator Config: None
+Collected Context Config: DBCache_F1B0_W4I1M0MC3_R0.24_N12_CFG1, Calibrator Config: None
+WAN_EVIDENCE completed

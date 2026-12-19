@@ -1,0 +1,2 @@
+Building SP subgroups from explicit sp_group_ranks (sp_size=2, ulysses=2, ring=1, use_ulysses_low=True).
+WAN_EVIDENCE completed
